@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""One Instant Noodle Pack, One Genius Upgrade — round 2.
+"""One Instant Noodle Pack, One Genius Upgrade — round 2, revised.
 
-Writes a single sentence (178 characters) to /output/entry.txt:
-one real upgrade -- sizzling garlic in the packet's own seasoning
-oil, in the same pot, before the water goes in -- that turns a
-packet of instant noodles into a restaurant-grade bowl.
+Writes a single sentence (163 characters) to /output/entry.txt:
+one real upgrade -- cracking an egg into the broth and poaching
+it until the yolk runs molten gold and turns the broth silky and
+rich -- that turns a packet of instant noodles into dinner.
 
 Standard library only. Deterministic: no network, no clock, no
 randomness. Running it twice produces byte-identical output.
@@ -18,9 +18,9 @@ import os
 import sys
 
 ENTRY = (
-    "Sizzle garlic in the seasoning oil in the same pot, then add "
-    "the water \u2014 the broth turns smoky, savoury, and fragrant, "
-    "and the packet stops being instant, it starts being dinner."
+    "Crack one egg into the broth, poach it until the yolk runs "
+    "molten gold and turns the broth silky and rich \u2014 the packet "
+    "stops being instant, it starts being dinner."
 )
 
 MAX_CHARS = 180

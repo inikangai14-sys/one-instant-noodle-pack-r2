@@ -1,8 +1,10 @@
 # Candidate lines — round 2
 
-Final: **V10** (178 characters). All counts are Python `len()` on the
+Final: **V12** (163 characters). All counts are Python `len()` on the
 exact string. Reversal variants: V5, V9. Rejected single-image
-variant: V11.
+variant: V11. V10 was the R2 final until the jury (9 Des 2026
+~20:45 WIB) ruled it loses narrowly to the round 1 entry on C1;
+V12, the improved egg, was promoted in its place.
 
 ## V1 — bloom garlic (140)
 > Bloom the garlic in the seasoning oil first, hissing and golden, then cook the noodles in it, and the broth turns rich, smoky, and fragrant.
@@ -66,17 +68,28 @@ Same half-water idea as V5 with the "dinner" callback, but it opens
 on a measurement ("Use half the water") instead of an action with
 sound or smell, so C4 is weaker than V10's sizzle.
 
-## V10 — FINAL, garlic sizzle (178)
+## V10 — SUPERSEDED, garlic sizzle (178)
 > Sizzle garlic in the seasoning oil in the same pot, then add the water — the broth turns smoky, savoury, and fragrant, and the packet stops being instant, it starts being dinner.
 
-Chosen because it wins on every judge criterion at once: C1 one real
-upgrade (bloom garlic in the packet's own oil); C2 explicit taste
-payoff ("smoky, savoury, and fragrant") plus the "dinner" beat;
-C3 one move, same pot, no extra tool, nothing to source beyond a
-clove of garlic; C4 sound (sizzle), smell (fragrant), taste (smoky,
-savoury); C5 a single committed focus. It keeps round 1's winning
-callback shape while replacing the saturated egg mechanism with a
-technique almost nobody in the field is using.
+Was the R2 final until the jury ruled it loses narrowly to the
+round 1 entry in the deciding pairwise (C1: egg adds protein +
+sauce, garlic only adds aroma/taste). Still the best garlic variant
+in the set, and the fallback if the egg field-saturation concern
+outweighs the C1 win — but it does not beat the old entry, so it
+was demoted.
+
+## V12 — FINAL, improved egg (163)
+> Crack one egg into the broth, poach it until the yolk runs molten gold and turns the broth silky and rich — the packet stops being instant, it starts being dinner.
+
+Promoted by the jury as the only candidate that beats the round 1
+entry on C1 while raising C2/C4: it keeps the egg's C1 win
+(protein + yolk sauce, snack becomes a meal), C3 (zero
+dependencies), C5 (single focus), and grafts "and turns the broth
+silky and rich" onto the old line — closing the old entry's measured
+weakness (no explicit taste word, visual-only) without touching the
+winning callback. Vs the old entry: wins C2/C4, ties C1/C3/C5.
+Vs V10: wins C1 (first differing criterion) + C3. Estimated total
+~92%.
 
 ## V11 — single-image, REJECTED (66)
 > The broth glows amber in the bowl like sunset over a night market.

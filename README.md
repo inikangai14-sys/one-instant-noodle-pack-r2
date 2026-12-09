@@ -11,26 +11,29 @@ the [make.fun bounty "One Instant Noodle Pack, One Genius Upgrade"](https://make
 
 ## The entry
 
-> Sizzle garlic in the seasoning oil in the same pot, then add the water — the broth turns smoky, savoury, and fragrant, and the packet stops being instant, it starts being dinner.
+> Crack one egg into the broth, poach it until the yolk runs molten gold and turns the broth silky and rich — the packet stops being instant, it starts being dinner.
 
-178 characters, one sentence, one upgrade: bloom garlic in the
-packet's own seasoning oil, in the same pot, before the water goes
-in. The closing beat — "the packet stops being instant" — is a
-callback on the word *instant* itself: the noodles stop being instant
-food and start being dinner. See `VARIANTS.md` for the full candidate
-list, including two reversal variants and the rejected single-image
-variant.
+163 characters, one sentence, one upgrade: crack an egg into the
+broth and poach it until the yolk runs molten gold and turns the
+broth silky and rich. The closing beat — "the packet stops being
+instant" — is a callback on the word *instant* itself: the noodles
+stop being instant food and start being dinner. See `VARIANTS.md`
+for the full candidate list, including two reversal variants and the
+rejected single-image variant.
 
-## Why this beats the round 1 entry
+## Why this improves on the round 1 entry
 
 Round 1 ("Crack one egg into the broth, poach it until the yolk runs
-molten gold...") ranked 2155/2391: egg is the stock answer, so it tied
-every other egg entry and lost on sensory detail — visual-only, no
-smell, no sound, no explicit taste word. This version keeps the same
-winning callback shape but swaps the saturated mechanism for a rare
-one-pan technique: the sizzle is heard, the garlic is smelled, and
-"smoky, savoury, and fragrant" names the taste outright. One move, no
-extra pan, nothing to source beyond the packet and a clove of garlic.
+molten gold...") ranked 2155/2391: the egg is the stock answer, but
+it is also the strongest C1 upgrade in the field — protein plus yolk
+sauce, snack becomes a meal, with zero dependencies. Its measured
+weakness was sensory: visual-only ("molten gold"), no explicit taste
+word. This revision keeps the egg mechanism that wins C1 and grafts
+on "and turns the broth silky and rich" — the yolk now does visible
+work on the broth itself, naming the taste outright. The jury
+promoted this line (V12) over the garlic-sizzle V10 because the egg
+wins C1, the first criterion that differs, while the graft closes
+the C2/C4 gap V10 was built to fix.
 
 ## Run it
 
@@ -48,5 +51,5 @@ byte-identical output.
 ## Files
 
 - `main.py` — the program (writes the entry + self-check)
-- `VARIANTS.md` — all 11 candidate lines and why the final one was chosen
+- `VARIANTS.md` — all 12 candidate lines and why the final one was chosen
 - `LICENSE` — MIT
